@@ -1,5 +1,6 @@
 Many new features have been planned, currently from the original github repo I have added persistence.(No .exe released yet..)
 -----------
+Thanks to MrPancakes39\Desmos-Offline-Mode  
 Original readme:
 # Desmos | Offline Mode
 
