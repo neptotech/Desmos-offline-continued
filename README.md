@@ -1,3 +1,6 @@
+Many new features have been planned, currently from the original github repo I have added persistence.(No .exe released yet..)
+-----------
+Original readme:
 # Desmos | Offline Mode
 
 Desmos is a well known Graphing Calculator available for the web and mobile, but no desktop port exist.
